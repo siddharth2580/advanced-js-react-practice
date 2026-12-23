@@ -51,9 +51,3 @@ In `classOnePractice.js`, custom polyfills are attached safely to `Array.prototy
 
 ---
 
-## Getting Started (Local Setup)
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/advanced-js-react-practice.git](https://github.com/YOUR_USERNAME/advanced-js-react-practice.git)
-   cd advanced-js-react-practice
